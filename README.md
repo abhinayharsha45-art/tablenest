@@ -66,14 +66,3 @@ In VS Code, `Cmd+Shift+B` opens both terminals for you.
 ## Demo accounts (only when `SEED_DEMO=true`)
 
 `guest@tablenest.test`, `owner@tablenest.test`, `admin@tablenest.test`. The password is `DEMO_PASSWORD` in `backend/.env`.
-
-## Deployment
-
-1. Push to a new GitHub repository (`.env` files are ignored).
-2. **Render** web service: root directory `backend`, build `npm install`, start `npm start`.
-   Set `MONGO_URI`, `JWT_SECRET`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`,
-   `CLIENT_URL`, `SEED_DEMO=false` and `TZ=Asia/Kolkata` (booking times are local times).
-3. **Vercel**: root directory `frontend`, set `VITE_API_URL` to `https://<your-render-url>/api`.
-   `vercel.json` makes direct links to pages work.
-4. Set `CLIENT_URL` on Render to the Vercel address (no trailing slash).
-5. In Atlas, Network Access must allow Render (`0.0.0.0/0` on the free tier).
