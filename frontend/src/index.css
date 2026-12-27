@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf6ee;
+  --color-card: #ffffff;
+  --color-ink: #12302c;
+  --color-muted: #66756f;
+  --color-brand: #0f5a4a;
+  --color-accent: #f26b3a;
+  --color-line: #e8dfd0;
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', Figtree, sans-serif;
+  --radius-panel: 20px;
+}
+
+/* Defaults for plain HTML elements. Everything else is styled with utility classes in the components. */
+@layer base {
+  body { @apply bg-cream text-ink font-sans text-base leading-[1.55]; }
+  h1, h2, h3, h4 { @apply font-display font-bold leading-[1.15]; }
+  h1 { @apply mt-[.3rem] mb-4 text-[clamp(2.2rem,5vw,4rem)] font-extrabold; }
+  h2 { @apply mt-[1.6rem] mb-4 text-[1.7rem]; }
+  h3 { @apply text-[1.2rem]; }
+  h4 { @apply mt-[1.1rem] mb-2; }
+  a { @apply text-brand; }
+  img { max-width: 100%; }
+  button:not(:disabled) { cursor: pointer; }
+  button, input, select, textarea { line-height: normal; }
+  mark { background-color: transparent; }
+  small { font-size: smaller; }
+  label { @apply mb-[.7rem] block text-[.82rem] font-semibold; }
+  input, select, textarea {
+    @apply mt-1 w-full rounded-xl border-[1.5px] border-line bg-white px-[.8rem] py-[.65rem] text-[.95rem] font-normal text-ink;
+  }
+  input:focus, select:focus, textarea:focus { @apply outline-2 outline-offset-1 outline-brand outline-solid; }
+  input[type="checkbox"] { @apply accent-brand; }
+}
