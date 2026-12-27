@@ -3,6 +3,13 @@
 A multi-restaurant table booking platform built with the **MERN stack** (MongoDB, Express, React, Node.js).
 Diners find restaurants and reserve seats, owners manage their restaurant and bookings, and an admin approves listings.
 
+## Live demo
+
+- **Website:** https://tablenest-virid.vercel.app
+- **API:** https://tablenest-backend-79pv.onrender.com
+
+The backend runs on Render's free plan and sleeps when idle, so the first load can take about a minute.
+
 ## Features
 
 - Signup / login with JWT-based auth (customer, restaurant owner, admin)
