@@ -49,7 +49,7 @@ export default function Explore() {
           <div className={ui.row}>
             <h3>Filters</h3>
             <button type="button" className="leading-[1.55] text-accent" onClick={() => setParams({})}>Clear all</button>
-            <button type="button" className={`${ui.btnGhostSmall} hidden max-[861px]:inline-block`} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>{showFilters ? 'Hide' : 'Show'}</button>
+            <button type="button" className={`${ui.btnGhostSmall} min-[861px]:!hidden`} aria-expanded={showFilters} onClick={() => setShowFilters(!showFilters)}>{showFilters ? 'Hide' : 'Show'}</button>
           </div>
           <div className={`${showFilters ? '' : 'max-[861px]:hidden'}`}>
           <h4>Cuisine</h4>

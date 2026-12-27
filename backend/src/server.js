@@ -20,6 +20,8 @@ await connectDB();
 if (process.env.SEED_DEMO === 'true') await seed();
 
 const app = express();
+// Hosts like Render sit in front of the app, so read the visitor's own address for the login limit
+app.set('trust proxy', 1);
 app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5174' }));
 app.use(express.json({ limit: '100kb' }));
 app.use((req, res, next) => { req.body = req.body || {}; next(); });
